@@ -6,3 +6,10 @@ wires
 Arduino Uno
 2 servomotors
 1 protoboard
+
+Inputs:
+Buttons
+
+Outputs:
+LEDS
+Servomotor
