@@ -1,0 +1,1 @@
+(Adjuntar foto del esquema)
