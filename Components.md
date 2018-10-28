@@ -12,5 +12,6 @@ Inputs:
 Buttons
 
 Outputs:
-LEDS
+5 green LEDS
+5 red LEDS
 Servomotor
